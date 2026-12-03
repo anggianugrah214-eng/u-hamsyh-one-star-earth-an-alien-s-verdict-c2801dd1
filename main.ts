@@ -17,7 +17,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 const OUTPUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 
 const line =
-  "The brochure promised breathable air and friendly locals; the locals spent the week staring at glowing rectangles and calling it work. One star, would not return.";
+  "The brochure promised breathable air and friendly locals; the locals spent the whole trip staring at glowing rectangles and calling it work. One star, would not return.";
 
 // The sealed gate accepts UTF-8 text of 1 to 250 characters, not only
 // whitespace. Fail loudly here rather than write an entry that cannot win.
